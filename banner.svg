@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">AKUNEKO LAB</title>
+  <desc id="desc">Mathematics, Intelligence, Creation — a personal research space.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#334155" stroke-width="0.7" opacity="0.55"/></pattern>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0F172A"/><stop offset="1" stop-color="#1E293B"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+  <rect x="15" y="15" width="1170" height="290" rx="10" fill="url(#grid)"/>
+  <path d="M52 56H78M52 56V82M1148 264H1122M1148 264V238" fill="none" stroke="#93C5FD" stroke-width="2"/>
+  <text x="80" y="78" font-family="monospace" font-size="17" letter-spacing="3" fill="#93C5FD">PERSONAL RESEARCH SPACE</text>
+  <text x="76" y="145" font-family="Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="2" fill="#F1F5F9">AKUNEKO LAB</text>
+  <text x="80" y="187" font-family="monospace" font-size="20" fill="#B8CCE5">MATHEMATICS / INTELLIGENCE / CREATION</text>
+  <path d="M80 212H640" stroke="#475569" stroke-width="1"/>
+  <text x="80" y="246" font-family="Arial, sans-serif" font-size="19" fill="#CBD5E1">Understand through mathematics. Build through code.</text>
+  <g transform="translate(930 160)" fill="none">
+    <circle r="108" stroke="#475569" stroke-dasharray="3 7"/>
+    <circle r="71" stroke="#334155"/>
+    <path d="M-125 0H125M0-125V125" stroke="#475569" stroke-width="1"/>
+    <ellipse rx="121" ry="44" transform="rotate(33)" stroke="#93C5FD" stroke-width="1.7"/>
+    <ellipse rx="121" ry="44" transform="rotate(-33)" stroke="#7899BD" stroke-width="1.7"/>
+    <ellipse rx="121" ry="44" transform="rotate(90)" stroke="#526D8C" stroke-width="1.4"/>
+    <circle r="8" fill="#E2E8F0"/>
+    <circle cx="101" cy="66" r="5" fill="#93C5FD"/>
+    <circle cx="-101" cy="66" r="5" fill="#93C5FD"/>
+    <circle cy="-121" r="4" fill="#CBD5E1"/>
+  </g>
+</svg>
